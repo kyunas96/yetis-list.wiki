@@ -1,17 +1,17 @@
 ```js
 
  const PlaylistSchema = new Schema({
-  title: {
-    type: String,
-    required: true
+    title: {
+      type: String,
+      required: true
   },
-  songs: {
-    type: Array,
-    required: true
+    songs: {
+      type: Array,
+      required: true
   },
-  user: {
-    type: Schema.Types.ObjectId,
-    ref: 'users'
+    user: {
+      type: Schema.Types.ObjectId,
+      ref: 'users'
   }
 })
 
