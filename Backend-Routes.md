@@ -15,12 +15,18 @@
 * `DELETE /api/session`-log out
 
 ### `playlists`
-* `GET /api/playlist`-returns relevant playlist (filtered by data/params)
-* `GET /api/playlist/:id`-returns a playlist
+* `GET /api/playlists`-returns relevant playlist (filtered by data/params)
+* `GET /api/playlists/:playlistId`-returns a playlist
 * `POST /api/playlists`-creates a playlist
-* `PATCH /api/playlists/:id`-edit a playlist
-* `DELETE /api/playlists/:id`-remove a playlist
+* `PATCH /api/playlists/:playlistId`-edit a playlist
+* `DELETE /api/playlists/:playlistId`-remove a playlist
 
 ### `likes`
 * `POST /api/likes`-like a playlist
 * `DELETE /api/likes/:id`-unlike a playlist
+
+### `comments`
+* `GET /api/playlists/:playlistId/comments`-returns comments for a playlist
+* `POST /api/playlists/:playlistId/comments`-posts comments to a playlist
+* `PATCH /api/playlists/:playlistId/comments/:commentId`-edit a comment on a playlist
+* `DELETE /api/playlists/:playlistId/comments/:commentId`-remove a comment on a playlist
