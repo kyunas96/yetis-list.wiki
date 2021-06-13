@@ -1,17 +1,20 @@
 ```js
 
- const PlaylistSchema = new Schema({
-    title: {
-      type: String,
-      required: true
+const PlaylistSchema = new Schema({
+  title: {
+    type: String,
+    required: true
   },
-    songs: {
-      type: Array,
-      required: true
+  description: {
+      type: Text
   },
-    user: {
-      type: Schema.Types.ObjectId,
-      ref: 'users'
+  songs: {
+    type: Array,
+    required: true
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'users'
   }
 })
 
@@ -35,5 +38,35 @@ const UserSchema = new Schema({
     playlists: {
       type: [Playlist]
     }
+})
+
+const likeSchema = new Schema({
+  userRef: {
+      type: Schema.Types.ObjectId,
+      ref: 'users',
+      required: true
+  },
+  playListRef: {
+     type: Schema.Types.ObjectId,
+     ref: 'playlists',
+     required: true
+  }
+})
+
+const commentSchema = new Schema({
+  userRef: {
+      type: Schema.Types.ObjectId,
+      ref: 'users',
+      required: true
+  },
+  playListRef: {
+     type: Schema.Types.ObjectId,
+     ref: 'playlists',
+     required: true
+  },
+  body: {
+     type: Text,
+     required: true,
+  }
 })
 ```
