@@ -17,3 +17,5 @@
   * `PlaylistShow`
 * `/playlist/:playlistId/edit`
   * `PlaylistForm`
+* `/songs/:songId`
+  * `SongShow`
