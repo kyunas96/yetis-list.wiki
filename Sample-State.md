@@ -52,11 +52,12 @@
 
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    currentPlaylist: 432
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["Post description cannot be blank", "Post must contain an image"]
+    playlistForm: ["Playlist description cannot be blank", "Playlist must contain an image"]
   },
   session: {
     { 
