@@ -1,56 +1,52 @@
 ```js
 {
   entities: {
-    posts:{
+    playlists:{
       1: {
         id: 1,
-        description: "Sunset",
-        posterId: 25,
-        imageUrl: "aws.com/photos/256"
+        title: "Sunset jammin",
+        posterId: 25
       },
       2: {
         id: 2,
-        description: "Skyline",
-        posterId: 99,
-        imageUrl: "aws.com/photos/576"
+        description: "Skyline to heaven",
+        posterId: 99
       }
     },
     users: {
       1: {
         id: 1,
-        username: "goldenhour",
-        imageUrl: "aws.com/photos/271"
+        username: "goldenhour"
       },
       2: {
         id: 2,
-        username: "filmOnly",
-        imageUrl: "aws.com/photos/999"
+        username: "filmOnly"
       }
     },
     likes: {
       1: {
         id: 1,
-        postId: 5,
+        playlistId: 5,
         likerId: 7
       },
       2: {
         id: 2,
-        postId: 9,
+        playlistId: 9,
         likerId: 20
       }
     },
     comments: {
       1: {
         id: 1,
-        postId: 1,
+        playlistId: 1,
         commenterId: 2,
-        commentText: "Nice sunset"
+        commentText: "Nice jams"
       },
       2: {
         id: 2,
-        postId: 2,
+        playlistId: 2,
         commenterId: 2,
-        commentText: "Is that LA?"
+        commentText: "Is that Led Zepp???"
       }
     }
 
