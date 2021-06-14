@@ -1,7 +1,5 @@
 # Yetis List
 
-### Yetis List 
-
 Yetis List is a music recommendation app that uses Spotify's API to associate similar sounds.
 
 ## Background and Overview
