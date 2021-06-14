@@ -5,12 +5,15 @@
       1: {
         id: 1,
         title: "Sunset jammin",
-        posterId: 25
+        posterId: 25,
+        songs: [4, 12 ,532, 123]
+        }
       },
       2: {
         id: 2,
         description: "Skyline to heaven",
-        posterId: 99
+        posterId: 99,
+        songs: [5432 , 43, 1543]
       }
     },
     users: {
