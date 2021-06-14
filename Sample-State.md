@@ -52,9 +52,7 @@
 
   },
   ui: {
-    loading: true/false,
-    currentImage: "aws.com/photos/576",
-    imageBlowup: true/false
+    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
