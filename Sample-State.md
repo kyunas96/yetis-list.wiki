@@ -20,7 +20,7 @@
       },
       2: {
         id: 2,
-        username: "filmOnly"
+        username: "vinylOnly"
       }
     },
     likes: {
