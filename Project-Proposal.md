@@ -61,10 +61,9 @@ Technical challenges:
   - Begin design layout of graphs and site styling / Assisting - **Kevin OConnor** 
 
 ### June 15
-  - Continue and complete the basic work from Sunday - **All**
   - Build login/signup view on Chrome - **Kevin OConnor/Brian Codington**
-  - Connect React-based Web application to database **All**
-  - Write and test Spotify api calls - **Elijah Ally/Kevin Yunas**
+  - Connect React-based Web application to database **Elijah Ally**
+  - Write and test Spotify api calls - **Kevin Yunas**
 
 ### June 16
   - Maintaining a similar theme for styling - **Kevin OConnor** 
