@@ -72,9 +72,9 @@ Technical challenges:
   - Likes - **Brian Codington**
 
 ### June 17 **All**
-  - Implement Search capabilities
-  - Implement Spotify Api
-  - Display song info to user
+  - Implement Search capabilities - **Kevin Yunas/Brian Codington**
+  - Display song info to user - **Kevin OConnor**
+  - Playlist show page - **Elijah Ally**
 
 ### June 18 **All**
   - Make seed/demo data and visualizations for guest user
