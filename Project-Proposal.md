@@ -71,16 +71,16 @@ Technical challenges:
   - Comments CRUD - **Kevin Yunas**
   - Likes - **Brian Codington**
 
-### June 17 **All**
+### June 17
   - Implement Search capabilities - **Kevin Yunas/Brian Codington**
   - Display song info to user - **Kevin OConnor**
   - Playlist show page - **Elijah Ally**
 
-### June 18 **All**
-  - Make seed/demo data and visualizations for guest user
-  - Complete Production README.md
-  - Refine design/CSS 
-  - Finish testing and debugging
+### June 18 
+  - Finish up search bar functionality - **Kevin Yunas/Brian Codington**
+  - Complete Production README.md - **Kevin OConnor/Elijah Ally**
+  - Refine design/CSS - **All**
+  - Finish testing and debugging - **All**
   
 
 
