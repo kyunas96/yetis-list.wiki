@@ -77,10 +77,9 @@ Technical challenges:
   - Playlist show page - **Elijah Ally**
 
 ### June 18 
-  - Finish up search bar functionality - **Kevin Yunas/Brian Codington**
-  - Complete Production README.md - **Kevin OConnor/Elijah Ally**
   - Refine design/CSS - **All**
   - Finish testing and debugging - **All**
+  - Push to Heroku - **All**
   
 
 
