@@ -1,21 +1,16 @@
 * `/`
-  * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/users/:userId`
-  * `UserProfile`
-  * `PlaylistIndex`
-    * `PlaylistIndexItem`
-* `/playlists/`
-  * `PlayListIndex`
-    * `PlayListIndexItem`
-* `/playlist/new`
-  * `PlaylistForm`
-* `/playlist/:playlistId`
-  * `PlaylistShow`
-* `/playlist/:playlistId/edit`
-  * `PlaylistForm`
-* `/songs/:songId`
-  * `SongShow`
+  * `MainPage`
+* `/users/:id/playlist/:playlistId`
+  * `PlaylistShowPage`
+* `users/:id/create-playlist`
+  * `PlaylistCreatePage`
+* `/users/:id/playlists/current`
+  * `CurrentPlaylistShow`
+* `/users/:id/playlist-feed`
+  * `PlaylistFeedPage`
+* `/users/:userId/profile`
+  * `UserProfilePage`
+* `/users/:id/`
+  * `UserMainPage`
+* `/contactUs`
+  * `ContactPage`
